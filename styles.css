@@ -152,7 +152,7 @@ img{max-width:100%; display:block}
 .rrss-item b{font-size:14px; letter-spacing:1px; text-transform:uppercase}
 
 /* ===== Página de espectáculo ===== */
-.page-hero{background:var(--blue); color:#fff; text-align:center; padding:48px 24px}
+.page-hero{background:var(--blue); color:#fff; text-align:center; padding:18px 24px 40px}
 .page-hero .eyebrow{color:#ffd9b8}
 .page-hero h1{font-size:clamp(32px,6vw,58px); margin:8px 0 10px}
 .page-hero .tagline{font-size:clamp(16px,2.2vw,20px); color:#eaf1f8; max-width:60ch; margin:0 auto}
