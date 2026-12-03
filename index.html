@@ -135,11 +135,11 @@
   </section>
 
   <!-- ===== FRANJA DE LETRAS EN MOVIMIENTO ===== -->
-  <section class="marquee-band" aria-label="¡Teatro 100 % improvisado!">
+  <section class="marquee-band" aria-label="Improvisa, ríe, imagina, crea">
     <div class="mq-rows" aria-hidden="true">
-      <div class="mq-row mq-soft" data-dir="1"><span>¡TEATRO 100% IMPROVISADO!</span></div>
-      <div class="mq-row mq-strong" data-dir="-1"><span>¡TEATRO 100% IMPROVISADO!</span></div>
-      <div class="mq-row mq-soft" data-dir="1"><span>¡TEATRO 100% IMPROVISADO!</span></div>
+      <div class="mq-row mq-soft" data-dir="1"><span>IMPROVISA</span><span>RÍE</span><span>IMAGINA</span><span>CREA</span></div>
+      <div class="mq-row mq-strong" data-dir="-1"><span>CREA</span><span>IMPROVISA</span><span>RÍE</span><span>IMAGINA</span></div>
+      <div class="mq-row mq-soft" data-dir="1"><span>IMAGINA</span><span>CREA</span><span>IMPROVISA</span><span>RÍE</span></div>
     </div>
     <img class="mq-figure" src="assets/impro-duo.webp" alt="Los dos actores de ImproXpresión en plena escena" width="732" height="784" loading="lazy">
   </section>
@@ -521,7 +521,7 @@
 (function(){
   var band=document.querySelector('.marquee-band'); if(!band) return;
   var rows=[].slice.call(band.querySelectorAll('.mq-row'));
-  rows.forEach(function(r){ var t=r.innerHTML; r.innerHTML='<div class="mq-track">'+t+t+t+t+t+t+'</div>'; });
+  rows.forEach(function(r){ var t='<span class="mq-set">'+r.innerHTML+'</span>'; r.innerHTML='<div class="mq-track">'+t+t+t+t+'</div>'; });
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var pos=0, last=performance.now(), lastY=window.scrollY, vis=false, raf=0;
   function frame(now){
