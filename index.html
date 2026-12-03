@@ -7,7 +7,7 @@
   <meta name="description" content="ImproXpresión: compañía de teatro de improvisación de Illescas (Toledo). Espectáculos en directo, eventos de empresa, clases de impro y talleres para ayuntamientos, colegios, bibliotecas y empresas en Toledo y Castilla-La Mancha.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Raleway:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@400;500;600;700;800&family=Raleway:wght@500;600;700&display=swap">
   <meta name="theme-color" content="#1668c1">
 <link rel="canonical" href="https://www.improxpresion.com/">
 <link rel="icon" href="favicon.ico" sizes="any">
@@ -132,6 +132,16 @@
         música y juego escénico para que cada función sea única e irrepetible.
       </p>
     </div>
+  </section>
+
+  <!-- ===== FRANJA DE LETRAS EN MOVIMIENTO ===== -->
+  <section class="marquee-band" aria-label="¡Teatro 100 % improvisado!">
+    <div class="mq-rows" aria-hidden="true">
+      <div class="mq-row mq-soft" data-dir="1"><span>¡TEATRO 100% IMPROVISADO!</span></div>
+      <div class="mq-row mq-strong" data-dir="-1"><span>¡TEATRO 100% IMPROVISADO!</span></div>
+      <div class="mq-row mq-soft" data-dir="1"><span>¡TEATRO 100% IMPROVISADO!</span></div>
+    </div>
+    <img class="mq-figure" src="assets/impro-figura.webp" alt="Actor de ImproXpresión en plena función con un aro amarillo" width="451" height="1100" loading="lazy">
   </section>
 
   <!-- ===== ESPECTÁCULOS (azul) ===== -->
@@ -505,6 +515,29 @@
 </script>
 <!-- Instagram: se carga sólo si el usuario acepta cookies -->
 <script data-cookie-src="https://www.instagram.com/embed.js"></script>
+<script>
+/* Franja de letras: filas de arriba y abajo hacia un lado, la del medio hacia el otro.
+   Avanzan solas y aceleran al hacer scroll. */
+(function(){
+  var band=document.querySelector('.marquee-band'); if(!band) return;
+  var rows=[].slice.call(band.querySelectorAll('.mq-row'));
+  rows.forEach(function(r){ var t=r.innerHTML; r.innerHTML='<div class="mq-track">'+t+t+t+t+t+t+'</div>'; });
+  if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var pos=0, last=performance.now(), lastY=window.scrollY, vis=false, raf=0;
+  function frame(now){
+    var dt=Math.min(now-last,50); last=now;
+    var y=window.scrollY, boost=Math.abs(y-lastY); lastY=y;
+    pos+=dt*0.05+boost*0.6;
+    rows.forEach(function(r){
+      var tr=r.firstChild, w=tr.firstChild.offsetWidth; if(!w) return;
+      var x=(pos%w); if(r.dataset.dir==='1') x=-w+x; else x=-x;
+      tr.style.transform='translate3d('+x+'px,0,0)';
+    });
+    raf=vis?requestAnimationFrame(frame):0;
+  }
+  new IntersectionObserver(function(e){ vis=e[0].isIntersecting; if(vis&&!raf){ last=performance.now(); lastY=window.scrollY; raf=requestAnimationFrame(frame);} }).observe(band);
+})();
+</script>
 <script src="assets/reveal.js" defer></script>
 <script src="assets/cookies.js" defer></script>
 <a class="wa-float" href="https://wa.me/34621265518?text=Hola%2C%20os%20escribo%20desde%20la%20web%20de%20ImproXpresi%C3%B3n" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.1.6 2.8.5.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.6-.3z"/></svg><span>WhatsApp</span></a>
