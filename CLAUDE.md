@@ -22,6 +22,8 @@
   - Tras cada cambio: commit aquí y entrega al usuario un ZIP (con SendUserFile) SOLO con los archivos de la
     web que han cambiado, respetando sus carpetas, más una lista de: archivos a borrar y el peso que debe
     tener cada archivo subido (en KB, como los muestra Aurbox: KiB con 2 decimales).
+  - Si lo único que cambia son archivos .html sueltos, envíalos directamente con SendUserFile, sin ZIP
+    (petición del usuario, 05-12-2026). Indica en qué carpeta va cada uno.
   - Explícale siempre: borrar primero el archivo antiguo y después subir el nuevo (si no, Aurbox crea copias
     con " (1)" en lugar de sustituir), comprobar el peso y luego Publicar.
   - Un push a GitHub **no** publica nada por sí solo.
