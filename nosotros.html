@@ -25,6 +25,18 @@
 <meta name="twitter:description" content="Conoce a ImproXpresión: compañía de teatro de improvisación de Illescas (Toledo). Conoce al equipo: Edu Salgado y Abraham Efegé.">
 <meta name="twitter:image" content="https://www.improxpresion.com/assets/og-improxpresion.jpg">
 <link rel="stylesheet" href="styles.css">
+<style>
+  .cv{margin:18px auto 0; max-width:440px; text-align:left; background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow); overflow:hidden}
+  .cv summary{list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:14px; padding:14px 20px; font-weight:700; color:var(--blue-dark)}
+  .cv summary::-webkit-details-marker{display:none}
+  .cv summary::after{content:"+"; flex:0 0 auto; width:28px; height:28px; border-radius:50%; display:grid; place-items:center; background:var(--orange); color:#fff; font-weight:800; font-size:1.15rem; line-height:1; transition:transform .2s}
+  .cv[open] summary::after{transform:rotate(45deg)}
+  .cv[open] summary{border-bottom:1px solid var(--line)}
+  .cv-body{padding:6px 20px 16px}
+  .cv h4{color:var(--orange); font-size:.8rem; letter-spacing:.08em; text-transform:uppercase; margin:16px 0 6px}
+  .cv ul{margin:0; padding-left:18px; color:#444; line-height:1.55; font-size:.95rem}
+  .cv li{margin:0 0 5px}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="topbar-inner">
@@ -91,12 +103,76 @@
           <h3>Abraham Efegé</h3>
           <p>Actor de teatro de improvisación valenciano formado en la terreta y en compañías de Madrid.</p>
           <p>Ha participado en diferentes shows y formatos de impro para diferentes edades. Presentador y animador de público de espectáculos de todo tipo.</p>
+          <details class="cv">
+            <summary>Ver trayectoria</summary>
+            <div class="cv-body">
+              <h4>En cartelera</h4>
+              <ul>
+                <li><b>Impro Cuentos</b> · ImproXpresión · desde marzo 2025</li>
+                <li><b>El juego de la Sepia</b> · desde mayo 2025 (suplente)</li>
+                <li><b>Impro Remember</b> · ImproXpresión · desde marzo 2026</li>
+              </ul>
+              <h4>Historial</h4>
+              <ul>
+                <li><b>Retales</b>, como filial de Teatro Instantáneo dentro de la escuela (Valencia)</li>
+                <li><b>Teatruras</b>, en el elenco de Teatro Instantáneo</li>
+                <li>Maestro de ceremonias en diferentes matches de impro</li>
+                <li>Presentador en eventos, pases culturales y muestras de fin de curso</li>
+              </ul>
+              <h4>Formación</h4>
+              <ul>
+                <li><b>Improvisación</b> · Teatro Instantáneo (Valencia), con Miguel Moraga · 2012–2014</li>
+                <li><b>Estilos y estructuras aplicadas a la impro</b> · Raquel Racionero, Paula Galimberti, Andrés Pastorini, Gonzalo Piñan, Al Tran Tran</li>
+                <li><b>Comedia y cuerpo</b> · Edu Ferrés, Toto Turcio, Rubén Hernández</li>
+                <li><b>Clown</b> · Pablo Pundik</li>
+              </ul>
+              <h4>Docencia</h4>
+              <ul>
+                <li>Intensivo de impro de 10 horas en Espacio Esscenia (Griñón)</li>
+                <li>Intensivos de impro en Illescas y en Toledo (VAMUC)</li>
+              </ul>
+            </div>
+          </details>
         </article>
         <article class="member2">
           <div class="ph2"><img src="assets/edu.jpg" alt="Edu Salgado" onerror="this.parentNode.innerHTML='<div style=&quot;display:grid;place-content:center;height:100%;color:#999;font-size:.85rem;text-align:center;padding:16px&quot;>📷 assets/edu.jpg</div>'"></div>
           <h3>Edu Salgado</h3>
           <p>Actor de teatro de improvisación que ha participado en espectáculos por Madrid, Illescas, Ugena, Añover de Tajo, Pantoja…</p>
           <p>También es formador de teatro e impro para grupos de adultos, jóvenes e infantil en Ugena, en la escuela Menudos Artistas.</p>
+          <details class="cv">
+            <summary>Ver trayectoria</summary>
+            <div class="cv-body">
+              <h4>En cartelera</h4>
+              <ul>
+                <li><b>Impro Cuentos</b> · ImproXpresión · desde marzo 2025</li>
+                <li><b>El juego de la Sepia</b> · desde noviembre 2024</li>
+                <li><b>Impro Remember</b> · ImproXpresión · desde marzo 2026</li>
+              </ul>
+              <h4>Historial</h4>
+              <ul>
+                <li>Teatro contra la violencia de género · Añover de Tajo, noviembre 2024</li>
+                <li>Match de improvisación · Illescas, junio 2024</li>
+                <li>Teatro itinerante de calle · Añover de Tajo, julio 2024</li>
+                <li><i>Cuadros de amor y humor al fresco</i>, de José Luis Alonso de Santos · 2022 y 2024</li>
+                <li><i>Melocotón en almíbar</i>, de Miguel Mihura · Pantoja (Toledo), 2023</li>
+              </ul>
+              <h4>Formación</h4>
+              <ul>
+                <li><b>Improvisación</b> · 3.º curso en la Escuela Jamming Madrid, con Lolo Diego y Sara Párbole</li>
+                <li><b>Teatro</b> · Exit Music, Illescas · 2019–2024</li>
+                <li><b>Estilos y estructuras aplicadas a la impro</b> · Raquel Racionero, Sara Párbole, Paula Galimberti, Juanma Díez Diego, Andrés Pastorini, Gonzalo Piñan, Al Tran Tran</li>
+                <li><b>Comedia y cuerpo</b> · Luis Cao, Edu Ferrés, Toto Turcio, Rubén Hernández</li>
+                <li><b>Clown</b> · Pablo Pundik</li>
+                <li><b>Improvisación teatral, técnica básica</b> · ImproMadrid, Jamming y Teatro Asura</li>
+              </ul>
+              <h4>Docencia</h4>
+              <ul>
+                <li>Clases de teatro para peques, jóvenes y adultos en Menudos Artistas (Ugena)</li>
+                <li>Intensivo de impro de 10 horas en Espacio Esscenia (Griñón)</li>
+                <li>Intensivos de impro en Illescas y en Toledo (VAMUC)</li>
+              </ul>
+            </div>
+          </details>
         </article>
       </div>
     </section>
