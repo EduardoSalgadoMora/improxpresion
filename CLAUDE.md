@@ -50,3 +50,5 @@
 ## Facturación
 - ImproXpresión **no factura directamente**: las facturas las emite **Mustramit**. Tenlo en cuenta en presupuestos,
   dossieres y respuestas a empresas (por ejemplo, formación bonificable por FUNDAE: la factura sale de Mustramit).
+- Mustramit factura **siempre con 21 % de IVA** a empresas nacionales, sea cual sea el concepto: no puede facturar
+  formación o docencia exenta de IVA (no está dada de alta en esa actividad). Indica el IVA aparte en los presupuestos.
