@@ -44,4 +44,5 @@
   "el público", "las personas asistentes", "especialista", "quien quiera"… Evita el masculino genérico
   ("vosotros", "juntos", "compañeros", "uno de nosotros", "el experto invitado").
 - **Sin negaciones.** Redacta en positivo: nada de "no", "sin", "nadie", "ni", "todavía no".
-- **Comillas normales (" ")**, nunca las angulares (« »): al usuario le parecen artificiales.
+- **Sin comillas** en los textos de trabajo (escaletas, notas, dossieres): ni angulares (« ») ni rectas.
+  Al usuario le parecen artificiales. Solo si son imprescindibles, comillas rectas (" ").
