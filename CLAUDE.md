@@ -46,3 +46,7 @@
 - **Sin negaciones.** Redacta en positivo: nada de "no", "sin", "nadie", "ni", "todavía no".
 - **Sin comillas** en los textos de trabajo (escaletas, notas, dossieres): ni angulares (« ») ni rectas.
   Al usuario le parecen artificiales. Solo si son imprescindibles, comillas rectas (" ").
+
+## Facturación
+- ImproXpresión **no factura directamente**: las facturas las emite **Mustramit**. Tenlo en cuenta en presupuestos,
+  dossieres y respuestas a empresas (por ejemplo, formación bonificable por FUNDAE: la factura sale de Mustramit).
