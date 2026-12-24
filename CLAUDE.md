@@ -49,10 +49,13 @@
 
 ## Facturación
 - ImproXpresión **no factura directamente**: las facturas las emite **Mustramit**. Tenlo en cuenta en presupuestos,
-  dossieres y respuestas a empresas (por ejemplo, formación bonificable por FUNDAE: la factura sale de Mustramit).
+  dossieres y respuestas a empresas (la factura sale de Mustramit).
 - Mustramit factura **siempre con 21 % de IVA** a empresas nacionales, sea cual sea el concepto: no puede facturar
   formación o docencia exenta de IVA (no está dada de alta en esa actividad). Indica el IVA aparte en los presupuestos.
-- **Formación bonificable por FUNDAE: sí se puede** (confirmado por Mustramit el 16-12-2026). Mustramit figura como
-  entidad que imparte y emite la factura con el detalle que pida FUNDAE (nombre de la acción formativa, fechas, horas,
-  participantes, precio); hay que indicarles cómo debe ir la factura. El trámite lo hace la empresa o su gestoría;
-  ImproXpresión prepara programa, hojas de asistencia y evaluación.
+- **Formación bonificable por FUNDAE: hoy por hoy, a través de Mustramit queda descartada** (Mustramit, 24-12-2026:
+  la cooperativa está fuera del Registro Estatal de Entidades de Formación y su actividad le impide inscribirse).
+  Para bonificar, quien imparte debe estar inscrito en ese registro (declaración responsable) y la formación se comunica
+  a FUNDAE antes de empezar; solo cuenta la plantilla asalariada; la impartición NO se puede subcontratar (contratar docentes sí).
+  Vías en estudio con una asesora (Marta, presentada por Carlos, hermano de Edu): que Edu se dé de alta como autónomo y
+  se inscriba (revisando antes su contrato por cuenta ajena), o colaborar como docentes con una entidad ya inscrita.
+  Plantea los cursos como formación (objetivos, programa, asistencia, evaluación), nunca como team building.
